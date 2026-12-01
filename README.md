@@ -3,7 +3,7 @@
 
 
 <p align="center">
-<a href="https://decomytree.io/t/aCM6iu?invite=aCM6iu](https://colormytree.me/2026/01M8RVG49NRHJWJJB8W4N6AE4K"> COLOR MY TREE!!!</a> 
+<a href="https://colormytree.me/2026/01M8RVG49NRHJWJJB8W4N6AE4K"> COLOR MY TREE!!!</a> 
 
 <p align="center">
 <img width="384" height="216" alt="2dcc16d0e186f2091afc65ad1be6028b" src="https://github.com/user-attachments/assets/8fa8ff5e-0326-42ca-a46f-34b7ec4f9344" />
