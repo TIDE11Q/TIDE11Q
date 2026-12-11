@@ -2,7 +2,7 @@
 <img width="525" height="401" alt="180_Sem_Titulo_20261207194823" src="https://github.com/user-attachments/assets/75da2c24-9cdf-4cd2-83fa-bf798355d5e4" />
 
 <p align="center">
-special thanks to @MavaKorolev for this art!!! TYSM 
+special thanks to @MavaKorolev for this awesome art!!! TYSM 
 ㅤ
 ㅤ
 ㅤ
