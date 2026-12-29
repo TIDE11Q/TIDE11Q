@@ -1,8 +1,4 @@
 <p align="center">
-<img width="508" height="250" alt="659531e1b39ec2b8fdfe450e58f19468" src="https://github.com/user-attachments/assets/497ae63d-8346-467f-bcd6-0200a359e9b9" />
-
-
-<p align="center">
 <a href="https://colormytree.me/2026/01M8RVG49NRHJWJJB8W4N6AE4K"> my tree!!!</a> 
  <p align="center">
  <a href="https://decomytree.io/t/aCM6iu?invite=aCM6iu&page=2"> second tree</a> 
