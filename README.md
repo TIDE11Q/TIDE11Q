@@ -1,28 +1,26 @@
 <p align="center">
-<img width="525" height="401" alt="180_Sem_Titulo_20261207194823" src="https://github.com/user-attachments/assets/75da2c24-9cdf-4cd2-83fa-bf798355d5e4" />
-
-<p align="center">
-special thanks to @MavaKorolev for this awesome art!!! TYSM 
-ㅤ
-ㅤ
-ㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-
-<p align="center">
 <img width="508" height="250" alt="659531e1b39ec2b8fdfe450e58f19468" src="https://github.com/user-attachments/assets/497ae63d-8346-467f-bcd6-0200a359e9b9" />
 
 
 <p align="center">
-<a href="https://colormytree.me/2026/01M8RVG49NRHJWJJB8W4N6AE4K"> sign my tree!!!</a> 
-<p align="center">
-name ur git if u want a sign back ok ok
+<a href="https://colormytree.me/2026/01M8RVG49NRHJWJJB8W4N6AE4K"> my tree!!!</a> 
+ <p align="center">
+ <a href="https://decomytree.io/t/aCM6iu?invite=aCM6iu&page=2"> second tree</a> 
+
 
 <p align="center">
-<img width="384" height="216" alt="2dcc16d0e186f2091afc65ad1be6028b" src="https://github.com/user-attachments/assets/8fa8ff5e-0326-42ca-a46f-34b7ec4f9344" />
+<img width="350" height="388" alt="New Drawing62 (2)" src="https://github.com/user-attachments/assets/605e3322-e16d-43ac-8d32-936cc148f3ca" />
+
+<p align="center">
+in this little message i would like to tell that i have read and taken into account all the letters you left on my tree <img width="52" height="52" alt="none" src="https://github.com/user-attachments/assets/c00be19d-c3bc-4e9f-bb01-50d2bacc165e" /> your messages—both short and long, from people i barely know as well as from close friends—have had a greater impact on me than i can put into words. this is the first xmas where ive received SO MANY greetings... it has become truly bright magical and full of the holiday spirit—all thanks to all of you. each of your messages, like stars in the distant sky, helped me lift my gaze from the ground and allowed a brilliant light to touch my very heart cliche as that may sound. thank you so much! all ppl who wrote about mooting me or int w me DONT BE SHY!!!! ANNNYYTTTTIMMMEE!! or wait for me. im coming for you. 
+
+<p align="center">
+ my friends, oomfies, moots, people whom i admire and who have admired me and strangers. EVERYONE!!! i wish you merry christmas and a happy new year that youll spend exactly as youd wish BIIGGG CHEEERRRSSS <img width="44" height="36" alt="3c32f00b40a13f40f260f94eb2b349d3" src="https://github.com/user-attachments/assets/7a8867fd-0c61-429c-b3d0-1a46cbd0f36b" />
+
+
+
+
+
 
 ㅤ
 ㅤ
